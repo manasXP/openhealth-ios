@@ -1,0 +1,3 @@
+[submodule "deps/shared-kmp"]
+	path = deps/shared-kmp
+	url = https://github.com/manasXP/openhealth-kmp.git
